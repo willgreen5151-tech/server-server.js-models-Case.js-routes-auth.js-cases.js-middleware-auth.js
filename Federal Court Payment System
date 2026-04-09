@@ -1,0 +1,21 @@
+payment-platform/
+│
+├── frontend/
+│   ├── index.html
+│   ├── admin.html
+│   ├── style.css
+│   ├── app.js
+│   ├── admin.js
+│   ├── vercel.json
+│   └── docs/
+│       └── info.pdf
+│
+└── backend/
+    ├── server.js
+    ├── package.json
+    ├── .env (NOT uploaded)
+    ├── models/
+    │   └── Case.js
+    └── routes/
+        ├── auth.js
+        └── cases.js
